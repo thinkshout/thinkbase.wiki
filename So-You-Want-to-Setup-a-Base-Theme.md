@@ -1,7 +1,4 @@
-# Here's a handy guide for getting started. 
-***
-
-## Once you've cloned the project's repository, follow these steps:
+# Once you've cloned the project's repository, follow these steps:
 
 * `cd web/themes`
 * `mkdir custom`
@@ -10,7 +7,7 @@
 * Carefully inspect each file, remove any unnecessary files or code, and edit items like descriptions and such. 
 ** For example: regions are specified in the `thinkbase.info.yml` file. These regions will likely be different from project to project.
 
-## Set your custom theme as the default theme:
+# Set your custom theme as the default theme:
 
 * `drush uli` to login to your Drupal project.
 * Go to the `/admin/appearance` path.
