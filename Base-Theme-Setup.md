@@ -5,7 +5,7 @@
 * `git clone git@github.com:thinkshout/thinkbase.git project_name` (replacing the "project_name" with your own theme directory name).
 * Rename any instances of "thinkbase" with your project's theme name, files and content within files.
 * Carefully inspect each file, remove any unnecessary files or code, and edit items like descriptions and such. 
-1. For example: regions are specified in the `thinkbase.info.yml` file. These regions will likely be different from project to project.
+  * For example: regions are specified in the `thinkbase.info.yml` file. These regions will likely be different from project to project.
 
 # Set your custom theme as the default theme:
 
