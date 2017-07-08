@@ -13,3 +13,4 @@
 * Go to the `/admin/appearance` path.
 * Find your theme and click on "Set as default".
 * Make sure to commit any configuration changes that may have taken place after setting the theme as default.
+  * Namely the `config/core.extension.yml` and `config/system.theme.yml` files. 
